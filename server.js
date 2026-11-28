@@ -15,7 +15,7 @@ const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
 // ---------- Database ----------
-mongodb+srv://MAHIPACHWAN73:<db_Mahip30071730>@moplayerfolio.kmkfxvq.mongodb.net/
+mongodb+srv://MAHIPACHWAN73:db_Mahip30071730@moplayerfolio.kmkfxvq.mongodb.net/
 
 // ---------- First admin ----------
 // Pehli baar chalane par admin banta hai. Password turant badal lena.
