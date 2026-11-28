@@ -15,43 +15,7 @@ const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
 // ---------- Database ----------
-const db = new DatabaseSync(path.join(DATA_DIR, 'MO.PLAYERFOLIO.db'));
-db.exec(`
-CREATE TABLE IF NOT EXISTS users (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  username TEXT UNIQUE NOT NULL,
-  password_hash TEXT NOT NULL,
-  role TEXT NOT NULL DEFAULT 'player',
-  active INTEGER NOT NULL DEFAULT 1,
-  created_at TEXT DEFAULT CURRENT_TIMESTAMP
-);
-CREATE TABLE IF NOT EXISTS profiles (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  user_id INTEGER UNIQUE NOT NULL,
-  slug TEXT UNIQUE NOT NULL,
-  name TEXT DEFAULT '',
-  photo TEXT DEFAULT '',
-  position TEXT DEFAULT '',
-  age TEXT DEFAULT '',
-  weight_kg TEXT DEFAULT '',
-  height_cm TEXT DEFAULT '',
-  foot TEXT DEFAULT '',
-  jersey TEXT DEFAULT '',
-  whatsapp TEXT DEFAULT '',
-  whatsapp_msg TEXT DEFAULT 'Hello, I saw your profile and would like to connect.',
-  instagram TEXT DEFAULT '',
-  phone TEXT DEFAULT '',
-  email TEXT DEFAULT '',
-  location TEXT DEFAULT '',
-  cv_pdf TEXT DEFAULT '',
-  highlights TEXT DEFAULT '',
-  career TEXT DEFAULT '',
-  achievements TEXT DEFAULT '',
-  strengths TEXT DEFAULT '',
-  template TEXT DEFAULT 'classic',
-  FOREIGN KEY (user_id) REFERENCES users(id)
-);
-`);
+mongodb+srv://MAHIPACHWAN73:<db_Mahip30071730>@moplayerfolio.kmkfxvq.mongodb.net/
 
 // ---------- First admin ----------
 // Pehli baar chalane par admin banta hai. Password turant badal lena.

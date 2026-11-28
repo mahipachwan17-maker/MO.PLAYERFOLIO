@@ -1,11 +1,9 @@
 :root {
-  --black: #0b0b0c;
-  --black2: #151517;
-  --grey: #2a2a2e;
-  --grey2: #8a8a92;
-  --light: #e9e9ec;
-  --orange: #ff6a00;
-  --orange2: #ff8a33;
+  --black: #000000;
+  --black2: #121212;
+  --red-action: #EF0606;
+  --silver-text: #D3CCC7;
+  --offwhite-text: #EFEEE8;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
